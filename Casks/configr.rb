@@ -10,8 +10,8 @@ cask "configr" do
   # whole-file replace, so prose that quotes one gets rewritten into nonsense,
   # and its presence check would be satisfied by the prose instead of by the
   # stanza it is meant to be guarding.
-  version "0.2.5"
-  sha256 "7970cbfb3b63b8bf76e7526da7486bd27904f29a30a4ce6715a7ea17f4ca51a6"
+  version "0.2.8"
+  sha256 "98fc69227abaeb9c21d7c030fa4d04ead0c4c0ddda89a8bfb4b5798eeed3e4c7"
 
   url "https://github.com/danieldeusing/configr-releases/releases/download/v#{version}/Configr_#{version}_universal.dmg"
   name "Configr"
